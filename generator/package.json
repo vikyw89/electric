@@ -53,7 +53,7 @@
   "dependencies": {
     "@prisma/generator-helper": "^4.11.0",
     "code-block-writer": "^11.0.3",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "zod": "3.21.1"
   }
 }
